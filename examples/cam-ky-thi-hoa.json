@@ -1,0 +1,322 @@
+{
+  "title": "Cầm Kỳ Thi Họa — Siêu Khó (4 Vòng)",
+  "description": "Mini game 30 phút chia 4 vòng Cầm - Kì - Thi - Họa: Nhạc xưa & nay lẫn lộn cực khó, đấu trí lịch sử, điền thơ và soi ảnh lật ô!",
+  "language": "vi",
+  "visibility": "Private",
+  "slides": [
+    {
+      "type": "Info slide",
+      "time_sec": 30,
+      "question_voice": "Vietnamese (Linh)",
+      "media": { "type": "upload", "file": "quiz-cover.jpg" },
+      "text": "LUẬT CHƠI: Mini game gồm 4 vòng CẦM – KÌ – THI – HỌA (24 câu, ~30 phút). Đáp đúng càng nhanh điểm càng cao! Có câu tự gõ (chấp nhận không dấu), kéo thang đo và ghim bản đồ (càng sát tâm càng nhiều điểm). Sẵn sàng phá đảo chưa mấy ní?"
+    },
+    {
+      "type": "Info slide",
+      "time_sec": 12,
+      "question_voice": "Vietnamese (Linh)",
+      "media": { "type": "upload", "file": "round-cam.jpg" },
+      "text": "VÒNG 1: CẦM — Thẩm âm Xưa & Nay lẫn lộn! Từ tiền chiến, bài ca trường học tới indie/V-Pop ẩn mình, nghe đoạn cắt ngắn (25s) trước điệp khúc để chốt tên bài hát & nhạc lý!"
+    },
+    {
+      "type": "Type answer",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "media": { "type": "youtube", "url": "https://www.youtube.com/watch?v=BMPSanWqjIU", "start_sec": 38, "duration_sec": 25 },
+      "question": "Thẩm nhạc tiền chiến (đoạn trước điệp khúc): gõ chuẩn tên ca khúc:",
+      "accepted_answers": ["Thu quyến rũ", "thu quyến rũ", "Thu quyen ru"]
+    },
+    {
+      "type": "Buttons",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "media": { "type": "youtube", "url": "https://youtu.be/6YwaRv3nh5A?si=tTnHLgi8McASN7AE", "start_sec": 35, "duration_sec": 25 },
+      "question": "Cú twist cực gắt! Nghe giai điệu này và chốt tên bài hát chuẩn:",
+      "options": [
+        { "text": "Khúc ca Đại học Hồng Đức", "correct": true },
+        { "text": "Bài ca Sinh viên Hồng Đức", "correct": false },
+        { "text": "Hành khúc Tuổi trẻ Hồng Đức", "correct": false },
+        { "text": "Tự hào mái trường Hồng Đức", "correct": false }
+      ]
+    },
+    {
+      "type": "Type answer",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "media": { "type": "youtube", "url": "https://www.youtube.com/watch?v=EjeiS2QzZK0", "start_sec": 38, "duration_sec": 25 },
+      "question": "Tiền chiến tiếp chiêu: Nghe câu mở đầu và gõ tên nhạc phẩm này:",
+      "accepted_answers": ["Dư âm", "dư âm", "Du am"]
+    },
+    {
+      "type": "Type answer",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "media": { "type": "youtube", "url": "https://www.youtube.com/watch?v=aORBDYXPNLs", "start_sec": 20, "duration_sec": 25 },
+      "question": "Nhảy sang nhạc nay hệ Gen Z: Nghe verse đầu và gõ tên bài hát:",
+      "accepted_answers": ["Từng quen", "từng quen", "Tung quen"]
+    },
+    {
+      "type": "Buttons",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "media": { "type": "youtube", "url": "https://www.youtube.com/watch?v=Yw9Ra2UiVLw", "start_sec": 22, "duration_sec": 25 },
+      "question": "Bắt beat rap/R&B Gen Z: Đoạn nhạc đang phát thuộc bản hit nào?",
+      "options": [
+        { "text": "Chìm Sâu", "correct": true },
+        { "text": "Tại Vì Sao", "correct": false },
+        { "text": "Anh Đã Ổn Hơn", "correct": false },
+        { "text": "Nghe Như Tình Yêu", "correct": false }
+      ]
+    },
+    {
+      "type": "Buttons",
+      "time_sec": 20,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Trong âm nhạc cổ truyền Việt Nam, thang âm ngũ cung Bắc gồm 5 bậc nào?",
+      "options": [
+        { "text": "Hò - Xự - Xang - Xê - Cống", "correct": true },
+        { "text": "Cung - Thương - Giác - Chủy - Vũ", "correct": false },
+        { "text": "Đồ - Rê - Mi - Pha - Son", "correct": false },
+        { "text": "Liu - Ú - Xáng - Xề - Cồng", "correct": false }
+      ]
+    },
+    {
+      "type": "Checkboxes",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Những nhạc phẩm bất hủ nào sau đây là sáng tác của nhạc sĩ Đoàn Chuẩn – Từ Linh?",
+      "options": [
+        { "text": "Thu quyến rũ", "correct": true },
+        { "text": "Gửi gió cho mây ngàn bay", "correct": true },
+        { "text": "Lá đổ muôn chiều", "correct": true },
+        { "text": "Dư âm", "correct": false }
+      ]
+    },
+    {
+      "type": "Info slide",
+      "time_sec": 12,
+      "question_voice": "Vietnamese (Linh)",
+      "media": { "type": "upload", "file": "round-ky.jpg" },
+      "text": "VÒNG 2: KÌ — Đấu trí chiến thuật, lịch sử hóc búa và ghim tọa độ Việt Nam không nhãn chữ! Sai một li đi một dặm, sắp xếp chuẩn trình tự và nhắm thật chuẩn vị trí trên bản đồ nhé!"
+    },
+    {
+      "type": "Buttons",
+      "time_sec": 20,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Vị tướng nào dùng kế \"Tiên phát chế nhân\" đánh thẳng sang đất Tống năm 1075?",
+      "options": [
+        { "text": "Lý Thường Kiệt", "correct": true },
+        { "text": "Trần Hưng Đạo", "correct": false },
+        { "text": "Lê Hoàn", "correct": false },
+        { "text": "Quang Trung", "correct": false }
+      ]
+    },
+    {
+      "type": "Reorder",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Xếp 4 trận đánh vang dội lịch sử sau theo đúng thứ tự thời gian:",
+      "options": [
+        "Phòng tuyến Như Nguyệt",
+        "Chiến thắng Chương Dương",
+        "Hội thề Đông Quan",
+        "Ngọc Hồi - Đống Đa"
+      ]
+    },
+    {
+      "type": "Type answer",
+      "time_sec": 20,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Thành cổ bằng đá khối lớn xây năm 1397 ở Thanh Hóa là di sản thế giới nào?",
+      "accepted_answers": ["Thành nhà Hồ", "thành nhà hồ", "Thanh nha Ho", "Tây Đô", "Tay Do"]
+    },
+    {
+      "type": "Pinpoint",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "media": { "type": "upload", "file": "vietnam-map.png", "zoom_out": 12 },
+      "question": "Thử thách mắt diều hâu: Ghim đúng vị trí Mũi Cà Mau trên bản đồ!",
+      "target_pct": { "x": 37.0, "y": 94.0 }
+    },
+    {
+      "type": "Pinpoint",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "media": { "type": "upload", "file": "vietnam-map.png", "zoom_out": 12 },
+      "question": "Về miền Trung: Ghim đúng vị trí Cố đô Huế trên bản đồ Việt Nam!",
+      "target_pct": { "x": 68.0, "y": 53.0 }
+    },
+    {
+      "type": "Range",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Đoán chiều dài đường bờ biển Việt Nam (từ Móng Cái đến Hà Tiên, tính bằng km):",
+      "min": 1500,
+      "max": 5000,
+      "correct": 3260,
+      "unit": "km",
+      "require_exact": false
+    },
+    {
+      "type": "Info slide",
+      "time_sec": 12,
+      "question_voice": "Vietnamese (Linh)",
+      "media": { "type": "upload", "file": "round-thi.jpg" },
+      "text": "VÒNG 3: THI — Đọ trình văn chương cổ kim! Không còn mấy câu Truyện Kiều cơ bản đâu nhé — chuẩn bị tinh thần điền từ, giải mã tác giả và các áng thơ bất hủ của dân tộc!"
+    },
+    {
+      "type": "Type answer",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Tác phẩm nào của Nguyễn Trãi được mệnh danh là bản \"Thiên cổ hùng văn\"?",
+      "accepted_answers": ["Bình Ngô đại cáo", "bình ngô đại cáo", "Binh Ngo dai cao"]
+    },
+    {
+      "type": "Buttons",
+      "time_sec": 20,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Ai là tác giả tập thơ chữ Nôm nổi tiếng \"Quốc âm thi tập\" (254 bài)?",
+      "options": [
+        { "text": "Nguyễn Trãi", "correct": true },
+        { "text": "Nguyễn Bỉnh Khiêm", "correct": false },
+        { "text": "Lê Thánh Tông", "correct": false },
+        { "text": "Nguyễn Du", "correct": false }
+      ]
+    },
+    {
+      "type": "Buttons",
+      "time_sec": 20,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Hai câu \"Lá bàng đang đỏ ngọn cây / Sếu giang mang lạnh đang bay ngang trời\" của ai?",
+      "options": [
+        { "text": "Tố Hữu", "correct": true },
+        { "text": "Xuân Diệu", "correct": false },
+        { "text": "Huy Cận", "correct": false },
+        { "text": "Chế Lan Viên", "correct": false }
+      ]
+    },
+    {
+      "type": "Checkboxes",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Chọn đúng các thi phẩm thuộc phong trào Thơ Mới (1932–1945):",
+      "options": [
+        { "text": "Vội vàng (Xuân Diệu)", "correct": true },
+        { "text": "Tràng giang (Huy Cận)", "correct": true },
+        { "text": "Đây thôn Vĩ Dạ (Hàn Mặc Tử)", "correct": true },
+        { "text": "Bánh trôi nước (Hồ Xuân Hương)", "correct": false }
+      ]
+    },
+    {
+      "type": "Range",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Kiệt tác \"Truyện Kiều\" của Nguyễn Du có tổng cộng bao nhiêu câu thơ lục bát?",
+      "min": 2000,
+      "max": 5000,
+      "correct": 3254,
+      "unit": "câu",
+      "require_exact": false
+    },
+    {
+      "type": "Info slide",
+      "time_sec": 12,
+      "question_voice": "Vietnamese (Linh)",
+      "media": { "type": "upload", "file": "round-hoa.jpg" },
+      "text": "VÒNG 4: HỌA — Đọ mắt tinh tường từ hội họa kinh điển tới ẩm thực & di sản Việt! Ảnh món ăn sẽ mở dần từng ô đánh lừa thị giác, câu hỏi sâu hơn — tập trung lội ngược dòng nha!"
+    },
+    {
+      "type": "Buttons",
+      "time_sec": 20,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Danh họa nào KHÔNG thuộc bộ tứ \"Nhất Trí, Nhì Vân, Tam Lân, Tứ Cẩn\" của VN?",
+      "options": [
+        { "text": "Bùi Xuân Phái", "correct": true },
+        { "text": "Nguyễn Gia Trí", "correct": false },
+        { "text": "Tô Ngọc Vân", "correct": false },
+        { "text": "Trần Văn Cẩn", "correct": false }
+      ]
+    },
+    {
+      "type": "Checkboxes",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Chọn đúng các dòng tranh dân gian nổi tiếng truyền thống của Việt Nam:",
+      "options": [
+        { "text": "Tranh Đông Hồ (Bắc Ninh)", "correct": true },
+        { "text": "Tranh Hàng Trống (Hà Nội)", "correct": true },
+        { "text": "Tranh làng Sình (Huế)", "correct": true },
+        { "text": "Tranh Ukiyo-e (Kinh Bắc)", "correct": false }
+      ]
+    },
+    {
+      "type": "Type answer",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "media": { "type": "unsplash", "query": "vietnamese spring rolls", "reveal_effect": "12 random squares" },
+      "question": "Ảnh mở dần từng ô vuông — đoán nhanh tên món cuốn thanh mát này:",
+      "accepted_answers": ["Gỏi cuốn", "gỏi cuốn", "Goi cuon", "Nem cuốn", "nem cuốn"]
+    },
+    {
+      "type": "Buttons",
+      "time_sec": 20,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "media": { "type": "unsplash", "query": "vietnamese coffee", "reveal_effect": "12 random squares" },
+      "question": "Soi từng ô ảnh: Thức uống \"nạp pin\" pha từ phin và sữa đặc là gì?",
+      "options": [
+        { "text": "Cà phê sữa đá", "correct": true },
+        { "text": "Bạc xỉu cốt dừa", "correct": false },
+        { "text": "Cà phê muối Huế", "correct": false },
+        { "text": "Cà phê trứng", "correct": false }
+      ]
+    },
+    {
+      "type": "Buttons",
+      "time_sec": 20,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Món \"Cao lầu\" trứ danh Hội An có sợi mì vàng đặc trưng nhờ ngâm gạo với thứ gì?",
+      "options": [
+        { "text": "Nước tro củi tràm Cù Lao Chàm & giếng Bá Lễ", "correct": true },
+        { "text": "Bột nghệ tươi & nước dừa xiêm", "correct": false },
+        { "text": "Trứng vịt đồng & nước mắm nhĩ", "correct": false },
+        { "text": "Nước lá dành dành & muối biển", "correct": false }
+      ]
+    },
+    {
+      "type": "Checkboxes",
+      "time_sec": 45,
+      "question_voice": "Vietnamese (Linh)",
+      "answer_voice": "Vietnamese (Linh)",
+      "question": "Chọn đúng các công trình thuộc Quần thể Di tích Cố đô Huế (UNESCO 1993):",
+      "options": [
+        { "text": "Ngọ Môn", "correct": true },
+        { "text": "Điện Thái Hòa", "correct": true },
+        { "text": "Chùa Thiên Mụ", "correct": true },
+        { "text": "Tháp Bà Ponagar", "correct": false }
+      ]
+    }
+  ]
+}
